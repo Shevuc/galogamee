@@ -6,7 +6,7 @@ struct jogoGalo {
     bool b;   // true se a posição estiver ocupada
 };
 
-// Função para imprimir o tabuleiro
+// funcao para imprimir o tabuleiro
 void imprimir(jogoGalo t[3][3]) {
     cout << "\n";
     for(int i = 0; i < 3; i++) {
@@ -16,7 +16,7 @@ void imprimir(jogoGalo t[3][3]) {
     cout << "\n";
 }
 
-// Função para inicializar o tabuleiro
+// funcao para inicializar o tabuleiro
 void inicializar(jogoGalo t[3][3]) {
     for(int i = 0; i < 3; i++) {
         for(int j = 0; j < 3; j++) {
@@ -26,7 +26,7 @@ void inicializar(jogoGalo t[3][3]) {
     }
 }
 
-// Função para fazer uma jogada
+// funcao para fazer uma jogada
 bool jogar(jogoGalo t[3][3], int linha, int coluna, char jogador) {
     if(linha < 0 || linha > 2 || coluna < 0 || coluna > 2) return false;
     if(t[linha][coluna].b) return false;
